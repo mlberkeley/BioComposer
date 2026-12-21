@@ -19,6 +19,9 @@ Lucas Gu&nbsp;&middot;&nbsp;Tvisha Londhe&nbsp;&middot;&nbsp;Tejas Prabhune
 </div>
 
 ---
+# Latest from the BioComposer Team!
+As we continue to maintain and improve speed features of the package, we have also begun exploring applications of the package for scientific research. Our latest work can be found in this slide! (https://docs.google.com/presentation/d/1mulylTt0t7CZP3_6kA5SbYnZpnabWuj9L7T-pPR0gdE/edit?slide=id.p#slide=id.p)
+
 
 # Overview
 
